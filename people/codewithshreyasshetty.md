@@ -3,12 +3,12 @@ github: codewithshreyasshetty
 name: Shreyas A Shetty
 headline: AI engineer building Python, FastAPI and secure AI systems
 availability: open-to-offers
-open_to: [full-time]
-work_mode: [remote, hybrid]
+open_to: full-time
+work_mode: remote, hybrid
 location: Bengaluru, India
 timezone: UTC+5:30
-areas: [Python, FastAPI, SQL, RAG, AI agents, application security]
-links: [https://codewithshreyasshetty.github.io/shreyas-portfolio/, https://www.linkedin.com/in/shreyasashokshetty/]
+areas: Python, FastAPI, SQL, RAG, AI agents, application security
+links: https://codewithshreyasshetty.github.io/shreyas-portfolio/, https://www.linkedin.com/in/shreyasashokshetty/
 ---
 
 ## What I can do for you
